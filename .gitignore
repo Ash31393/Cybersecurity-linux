@@ -1,0 +1,98 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDE and editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+.project
+.classpath
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+venv/
+ENV/
+env/
+.venv
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+*.orig
+*.patch
+
+# Virtual environments
+.virtualenv
+.conda
+
+# Security sensitive files
+*.key
+*.pem
+*.ppk
+*.pass
+secrets/
+sensitive/
+credentials/
+
+# Flipper Zero artifacts
+*.faps
+*.sub
+flipper_data/
+
+# Kali VM snapshots
+*.snap
+*.vdi
+*.vmdk
+
+# Network captures (too large)
+*.pcap
+*.pcapng
+!labs/**/evidence/*.pcap
+
+# Build outputs
+*.o
+*.so
+*.a
+*.dylib
+
+# Dependency directories
+node_modules/
+vendor/
+.cargo/
+
+# Test coverage
+.coverage
+htmlcov/
+.pytest_cache/
+*.cover
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# OS specific
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Project specific
+*.vmem
+vm-snapshots/
+cache/
+tmp/
